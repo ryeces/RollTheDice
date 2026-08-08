@@ -28,7 +28,7 @@ function rollTheDice(){
                 const result = index === 0 ? dice1 : dice2;
                 element.src = `./images/dice${result}.png`;
         });
-        inLossLogic(dice1,dice2);        
+        winLossLogic(dice1,dice2);        
 
     }
 
